@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- ProductPulse is frontend-only: synthetic telemetry is generated deterministically in src/lib/data.ts from global filters held in PulseProvider (src/components/pp/context.tsx); why: portfolio demo with no backend.
+- Each dashboard view is its own route; the shared shell (sidebar, filters, case study, glossary) wraps <Outlet /> via AppShell in __root; why: filters persist across views.
